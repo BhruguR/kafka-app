@@ -1,0 +1,14 @@
+# Kafka client
+kafka-python==2.0.2
+
+# Fake data generation
+faker==24.9.0
+
+# Topic modelling
+bertopic==0.16.2
+
+# Sentence embeddings (used by BERTopic under the hood)
+sentence-transformers==3.0.1
+
+# Environment variable loading
+python-dotenv==1.0.1
