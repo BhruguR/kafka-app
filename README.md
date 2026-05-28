@@ -1,6 +1,6 @@
 # kafka-app
 
-A bare-bones Python + Apache Kafka news-categorisation pipeline. The categorization is bare-bones, however, the kafka mock consumer and producer work quite well!
+A bare-bones Python + Apache Kafka news-categorisation pipeline. The categorization is done by BerT, this is an out of the box categorization, and currently the kafka producer is mocked, ideally I want to cosume the firehose of some news site. 
 
 ```
 mock producer  →  Kafka (KRaft)  →  consumer  →  BERTopic categorizer
